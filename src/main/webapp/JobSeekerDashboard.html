@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Job Seeker Dashboard</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #74ABE2, #5563DE);
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .dashboard {
+        background: #fff;
+        padding: 40px 50px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        text-align: center;
+        width: 400px;
+    }
+
+    h2 {
+        color: #333;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #555;
+        margin-bottom: 25px;
+        font-size: 14px;
+    }
+
+    form {
+        margin: 10px 0;
+    }
+
+    input[type="submit"],
+    button {
+        background-color: #5563DE;
+        color: #fff;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        width: 100%;
+        transition: all 0.3s ease;
+        font-weight: 600;
+    }
+
+    input[type="submit"]:hover,
+    button:hover {
+        background-color: #333;
+        transform: scale(1.05);
+    }
+
+    footer {
+        margin-top: 20px;
+        font-size: 13px;
+        color: #666;
+    }
+</style>
+</head>
+<body>
+
+<div class="dashboard">
+    <h2>Welcome, Job Seeker!</h2>
+    <p>Manage your profile, apply for new jobs, and track your applications below</p>
+
+    <form action="profile.jsp">
+        <input type="submit" value="Profile">
+    </form>
+
+    <form action="applyjobs">
+        <input type="submit" value="Apply Jobs">
+    </form>
+
+    <form action="jsviewappliedjobs">
+        <button>View Applied Jobs</button>
+    </form>
+
+    <footer>
+        © 2025 Job Portal | Empowering your career journey
+    </footer>
+</div>
+
+</body>
+</html>

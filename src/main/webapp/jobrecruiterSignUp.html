@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Job Recruiter SignUp</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #74ABE2, #5563DE);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+   .signup-container {
+        background: #fff;
+        padding: 40px 50px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        width: 90%;
+        max-width: 400px;
+        text-align: center;
+    }
+    h2 {
+        color: #333;
+        margin-bottom: 25px;
+    }
+    form input, select {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+    }
+    #backbutton,input[type=submit] {
+        background-color: #5563DE;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+    #backbutton:hover,input[type=submit]:hover {
+        background-color: #333;
+        transform: scale(1.05);
+    }
+    .signin-link {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+    .signin-link a {
+        color: #5563DE;
+        text-decoration: none;
+        font-weight: 600;
+    }
+    .signin-link a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<div class="signup-container">
+    <h2>🏢 Recruiter Sign Up</h2>
+
+    <form action="jrsignup" method="post">
+        <div class="signin-link">
+            Already have an account?
+            <a href="jobrecruiterSignin.jsp">Sign In</a>
+        </div>
+
+        <input type="text" name="jsname" placeholder="Enter name" required>
+        <input type="email" name="jsemail" placeholder="Enter email" required>
+        <input type="tel" name="jsphone" placeholder="Enter Mobile No" required>
+        <input type="password" name="jspswd" placeholder="Enter password" required>
+
+        <select name="HighestDegree" required>
+            <option value="">Select Highest Qualification</option>
+            <option value="PostGraduate">Post Graduate</option>
+            <option value="UnderGraduate">Under Graduate</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="SSC">SSC</option>
+        </select>
+
+        <input type="text" name="companyname" placeholder="Your company name" required>
+        <input type="text" name="role" placeholder="Your role in the company" required>
+        <input type="text" name="companyloc" placeholder="Your company location" required>
+
+        <input type="submit" value="Sign Up">
+      	  
+        <input type="button" id="backbutton" value="Back to Home" onclick="window.location.href='index.html'"> 
+    </form>
+</div>
+
+</body>
+</html>

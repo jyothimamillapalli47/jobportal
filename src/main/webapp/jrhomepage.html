@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Recruiter Dashboard</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #74ABE2, #5563DE);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+    .dashboard {
+        background-color: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 40px 60px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+        text-align: center;
+    }
+    h1 {
+        font-size: 28px;
+        margin-bottom: 30px;
+        color: #fff;
+    }
+    form {
+        margin: 15px 0;
+    }
+    input[type=submit] {
+        background-color: #fff;
+        color: #5563DE;
+        border: none;
+        padding: 12px 25px;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-weight: 600;
+        width: 220px;
+    }
+    input[type=submit]:hover {
+        background-color: #5563DE;
+        color: #fff;
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+
+<div class="dashboard">
+    <h1>👔 Welcome to Job Recruiter Dashboard!</h1>
+
+    <form action="UploadPage.html">
+        <input type="submit" value="Post Jobs">
+    </form>
+
+    <form action="viewappliedjobs">
+        <input type="submit" value="View Jobs Applied List">
+    </form>
+
+    <form action="jrlogout">
+        <input type="submit" value="Logout">
+    </form>
+</div>
+
+</body>
+</html>

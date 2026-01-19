@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Job Seeker Signup</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #74ABE2, #5563DE);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 120vh;
+        margin: 0;
+    }
+
+    form {
+        background-color: #fff;
+        color: #333;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        width: 350px;
+        text-align: center;
+    }
+
+    form a input[type="button"] {
+        background-color: #6a67ce;
+        color: #fff;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: 600;
+    }
+
+    form a input[type="button"]:hover{
+        background-color: #574b90;
+        transform: scale(1.05);
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="password"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        outline: none;
+        transition: 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+        border-color: #5563DE;
+        box-shadow: 0 0 5px rgba(85,99,222,0.4);
+    }
+
+    input[type="radio"] {
+        margin: 5px 5px 5px 0;
+    }
+
+    #backbutton,input[type="submit"] {
+        background-color: #5563DE;
+        color: #fff;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-top: 10px;
+        transition: all 0.3s ease;
+        font-weight: 600;
+        width: 100%;
+    }
+
+    #backbutton:hover,input[type="submit"]:hover {
+        background-color: #333;
+        transform: scale(1.05);
+    }
+
+    textarea {
+        resize: none;
+    }
+
+    form a {
+        text-decoration: none;
+        color: #5563DE;
+        font-weight: 600;
+        margin-left: 8px;
+    }
+
+    form a:hover {
+        text-decoration: underline;
+    }
+
+    h2 {
+        margin-bottom: 15px;
+        color: #444;
+    }
+</style>
+</head>
+<body>
+
+<form action="jssignup" method="post">
+    <p style="font-weight: 600;">Already have an account?
+        <a href="jobseekerSignin.jsp"><input type="button" value="SignIn"></a>
+    </p>
+
+    <input type="text" name="jsname" placeholder="Enter name" required="required"><br>
+    <input type="email" name="jsemail" placeholder="Enter email" required="required"><br>
+    <input type="tel" name="jsphone" placeholder="Enter Mobile No:" required="required"><br>
+    <input type="password" name="jspswd" placeholder="Enter password" required="required"><br>
+
+    <select name="HighestDegree" required="required">
+        <option>Select an Option</option>
+        <option value="PostGraduate">Post Graduate</option>
+        <option value="UnderGraduate">Under Graduate</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="SSC">SSC</option>
+    </select><br>
+
+    <label>Job type</label><br>
+    <input type="radio" name="jobtype" value="FullTime"> Full Time   
+    <input type="radio" name="jobtype" value="PartTime"> Part Time <br><br>
+
+    <label>Address:</label><br>
+    <textarea rows="5" cols="10" name="address"></textarea><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="Gender" value="Male"> Male  
+    <input type="radio" name="Gender" value="Female"> Female<br>
+
+    <input type="submit" value="SignUp"> <br>
+    <input type="button" id="backbutton" value="Back to Home" onclick="window.location.href='index.html'"> 
+    
+</form>
+
+</body>
+</html>

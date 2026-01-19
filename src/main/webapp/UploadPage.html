@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Post a New Job</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #74ABE2, #5563DE);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+    .upload-container {
+        background-color: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        padding: 40px 60px;
+        border-radius: 20px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+        width: 400px;
+        text-align: center;
+        color: #fff;
+    }
+    h2 {
+        margin-bottom: 25px;
+        font-size: 26px;
+        color: #fff;
+    }
+    input[type=text], input[type=number], input[type=date] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        outline: none;
+        text-align: center;
+    }
+    input[type=submit] {
+        background-color: #fff;
+        color: #5563DE;
+        border: none;
+        padding: 12px 25px;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-weight: 600;
+        width: 100%;
+        margin-top: 10px;
+    }
+    input[type=submit]:hover {
+        background-color: #5563DE;
+        color: #fff;
+        transform: scale(1.05);
+    }
+    a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 500;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<div class="upload-container">
+    <h2>📝 Post a New Job</h2>
+
+    <form action="upload" method="post">
+        <input type="text" name="companyname" placeholder="Company Name" required>
+        <input type="text" name="location" placeholder="Company Location" required>
+        <input type="text" name="rolesreq" placeholder="Roles Required" required>
+        <input type="number" name="vacancies" placeholder="No. of Vacancies" required>
+        <input type="date" name="stdate" required>
+        <input type="date" name="enddate" required>
+        <input type="text" name="jobtype" placeholder="Intern / Part-time / Full-time" required>
+        <input type="text" name="salary" placeholder="Expected Salary">
+
+        <input type="submit" value="Upload Job">
+    </form>
+
+    <br>
+    <a href="jrhomepage.html">← Back to Dashboard</a>
+</div>
+
+</body>
+</html>

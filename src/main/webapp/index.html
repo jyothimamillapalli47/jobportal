@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Job Portal</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #74ABE2, #5563DE);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    .button-container {
+        display: flex;
+        gap: 20px;
+    }
+
+    a input[type="button"] {
+        background-color: #fff;
+        color: #333;
+        border: none;
+        padding: 12px 25px;
+        font-size: 1rem;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-weight: 600;
+    }
+
+    a input[type="button"]:hover {
+        background-color: #333;
+        color: #fff;
+        transform: scale(1.05);
+    }
+
+    footer {
+        position: absolute;
+        bottom: 20px;
+        font-size: 0.9rem;
+        opacity: 0.8;
+    }
+</style>
+</head>
+<body>
+
+    <h1>Welcome to Job Portal</h1>
+    <p>Choose Your Type</p>
+
+    <div class="button-container">
+        <a href="jobseekerSignup.html"><input type="button" value="Job Seeker"></a>
+        <a href="jobrecruiterSignUp.html"><input type="button" value="Job Recruiter"></a>
+    </div>
+
+    <footer>© 2025 Job Portal | Designed with ❤️</footer>
+
+</body>
+</html>
